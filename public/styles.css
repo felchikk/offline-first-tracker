@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; color: #222; }
+.wrap { max-width: 760px; margin: 20px auto; padding: 0 15px; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 15px; }
+h1 { font-size: 22px; margin: 0; }
+h2 { font-size: 15px; margin: 10px 0 6px; }
+.status-box { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.badge { font-size: 12px; padding: 3px 8px; border-radius: 4px; }
+.badge.online { background: #dff5df; color: #1e6b1e; }
+.badge.offline { background: #fdecea; color: #b71c1c; }
+.queue { font-size: 12px; color: #555; }
+.task-form { display: flex; gap: 8px; margin-bottom: 15px; }
+.task-form input, .task-form select { padding: 7px; border: 1px solid #ccc; border-radius: 4px; font-size: 13px; }
+.task-form input { flex: 1; }
+button { padding: 7px 12px; font-size: 13px; border: 1px solid #ccc; border-radius: 4px; background: #fff; cursor: pointer; }
+button:hover { background: #efefef; }
+.task-list { list-style: none; padding: 0; margin: 0; }
+.task-item { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 10px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.task-item label { display: flex; align-items: center; gap: 8px; flex: 1; cursor: pointer; }
+.task-title { font-size: 14px; }
+.task-title.done { text-decoration: line-through; color: #888; }
+.task-meta { display: flex; align-items: center; gap: 8px; }
+.prio { font-size: 11px; padding: 2px 6px; border-radius: 3px; background: #eee; }
+.prio.high { background: #fde2e2; color: #b71c1c; }
+.prio.medium { background: #fff3d6; color: #8a6100; }
+.prio.low { background: #e2f0fd; color: #1b5c8a; }
+.sync { font-size: 11px; padding: 2px 6px; border-radius: 3px; }
+.sync.pending { background: #fff3d6; color: #8a6100; }
+.sync.synced { background: #e2f5e2; color: #1e6b1e; }
+.delete { border-color: #e0b4b4; color: #b71c1c; }
+.log-box { margin-top: 20px; }
+.log { background: #1f1f1f; color: #d8ffd8; padding: 10px; border-radius: 6px; font-family: monospace; font-size: 12px; max-height: 180px; overflow-y: auto; }
